@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TasteHub - Service</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    <link rel="stylesheet" href="css/service.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="mobile-overlay" id="mobile-overlay"></div>
+
+    <header>
+        <a href="index.html" class="logo" style="text-decoration:none;">TasteHub<span class="dot">.</span></a>
+        <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="service.html" class="active">Service</a></li>
+                <li><a href="about.html">About us</a></li>
+                <li><a href="contact.html">Contacts</a></li>
+            </ul>
+            <div class="mobile-nav-footer">
+                <a href="signin.html" class="btn btn-primary btn-block mobile-nav-signin">Sign In</a>
+            </div>
+        </nav>
+        <div class="header-actions">
+            <a href="cart.html" class="cart-icon" style="color: inherit; text-decoration: none;">
+                <i class="fas fa-shopping-bag"></i>
+                <span class="badge" id="cart-badge">0</span>
+            </a>
+            <a href="signin.html" class="btn btn-primary">Sign in <i class="fas fa-sign-in-alt"></i></a>
+            <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <section class="service-page-header">
+        <div class="section-header center">
+            <p class="subtitle">WHAT WE DO</p>
+            <h2>Our Premium Services</h2>
+        </div>
+    </section>
+
+    <section class="detailed-services">
+        <div class="service-feature">
+            <div class="service-feature-img">
+                <img src="images/order.png" alt="Easy To Order">
+            </div>
+            <div class="service-feature-text">
+                <div class="icon-box"><i class="fas fa-mobile-alt"></i></div>
+                <h3>Easy To Order</h3>
+                <p>Ordering your favorite meal has never been easier. With our intuitive platform, you can browse, select, and checkout in just a few taps. We've streamlined the entire process so you can focus on what matters: enjoying delicious food.</p>
+                <ul class="feature-list">
+                    <li><i class="fas fa-check-circle"></i> User-friendly interface</li>
+                    <li><i class="fas fa-check-circle"></i> Quick reorder for favorites</li>
+                    <li><i class="fas fa-check-circle"></i> Secure payment options</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="service-feature reverse">
+            <div class="service-feature-img">
+                <img src="images/fast_delivery.png" alt="Fast Delivery">
+            </div>
+            <div class="service-feature-text">
+                <div class="icon-box"><i class="fas fa-shipping-fast"></i></div>
+                <h3>Lightning Fast Delivery</h3>
+                <p>We know you're hungry, and we don't like to keep you waiting. Our advanced routing system and dedicated fleet of delivery partners ensure your food arrives hot, fresh, and exactly when you expect it.</p>
+                <ul class="feature-list">
+                    <li><i class="fas fa-check-circle"></i> Real-time order tracking</li>
+                    <li><i class="fas fa-check-circle"></i> Insulated delivery bags</li>
+                    <li><i class="fas fa-check-circle"></i> Under 30 minutes guarantee</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="service-feature">
+            <div class="service-feature-img">
+                <img src="images/uncompromised_quality.png" alt="Best Quality">
+            </div>
+            <div class="service-feature-text">
+                <div class="icon-box"><i class="fas fa-award"></i></div>
+                <h3>Uncompromised Quality</h3>
+                <p>Quality is at the heart of everything we do. We partner with the top-rated restaurants in the city to bring you meals prepared with the freshest ingredients and utmost care.</p>
+                <ul class="feature-list">
+                    <li><i class="fas fa-check-circle"></i> Curated restaurant selection</li>
+                    <li><i class="fas fa-check-circle"></i> Strict quality control</li>
+                    <li><i class="fas fa-check-circle"></i> Freshness guaranteed</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq-section">
+        <div class="section-header center">
+            <p class="subtitle">QUESTIONS?</p>
+            <h2>Frequently Asked Questions</h2>
+        </div>
+        <div class="faq-container">
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h4>How long does delivery usually take?</h4>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Our average delivery time is between 25-40 minutes, depending on the restaurant's preparation time and your distance from the location. You can track your order in real-time.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h4>Is there a minimum order amount?</h4>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>The minimum order amount varies by restaurant. You can check the specific minimum order requirement on each restaurant's menu page.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h4>What happens if my food arrives cold?</h4>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>We use insulated bags to keep your food hot. If your order arrives cold or doesn't meet our quality standards, please contact our support team immediately for a resolution.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="index.html" class="logo" style="text-decoration:none;">TasteHub<span class="dot">.</span></a>
+                <p>We provide the best, most delicious food right to your doorstep with super fast delivery. Your satisfaction is our priority.</p>
+                <div class="footer-socials">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Our Menu</a></li>
+                    <li><a href="service.html">Services</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Info</h4>
+                <p><i class="fas fa-map-marker-alt"></i> No. 550, Siraj Nagar, Kanthale</p>
+                <p><i class="fas fa-phone-alt"></i> +94 75 729 8092</p>
+                <p><i class="fas fa-envelope"></i> tastehub@delivery.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 TasteHub. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/service.js"></script>
+    <script src="js/mobile.js"></script>
+</body>
+</html>
+

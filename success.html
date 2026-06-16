@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TasteHub - Order Successful</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/success.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="success-container">
+        <div class="success-box">
+            <div class="icon-circle">
+                <i class="fas fa-check"></i>
+            </div>
+            <h2>Order Successful!</h2>
+            <p>Thank you for ordering with TasteHub. Your delicious food is being prepared and will be delivered shortly.</p>
+            <p class="redirect-text">You will be redirected to the home page in <span id="countdown">5</span> seconds...</p>
+            <a href="index.html" class="btn btn-primary">Return to Home Now</a>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script>
+        let count = 5;
+        const countdownEl = document.getElementById('countdown');
+        const interval = setInterval(() => {
+            count--;
+            countdownEl.textContent = count;
+            if (count <= 0) {
+                clearInterval(interval);
+                window.location.href = 'index.html';
+            }
+        }, 1000);
+    </script>
+</body>
+</html>

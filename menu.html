@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TasteHub - Menu</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/menu.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+    <div class="mobile-overlay" id="mobile-overlay"></div>
+    <header>
+        <a href="index.html" class="logo" style="text-decoration:none;">TasteHub<span class="dot">.</span></a>
+        <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html" class="active">Menu</a></li>
+                <li><a href="service.html">Service</a></li>
+                <li><a href="about.html">About us</a></li>
+                <li><a href="contact.html">Contacts</a></li>
+            </ul>
+            <div class="mobile-nav-footer">
+                <a href="signin.html" class="btn btn-primary btn-block mobile-nav-signin">Sign In</a>
+            </div>
+        </nav>
+        <div class="header-actions">
+            <a href="cart.html" class="cart-icon" style="color: inherit; text-decoration: none;">
+                <i class="fas fa-shopping-bag"></i>
+                <span class="badge" id="cart-badge">0</span>
+            </a>
+            <a href="signin.html" class="btn btn-primary">Sign in <i class="fas fa-sign-in-alt"></i></a>
+            <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+    <section class="menu-page-header">
+        <div class="section-header center">
+            <p class="subtitle">EXPLORE</p>
+            <h2>Our Delicious Menu</h2>
+        </div>
+        
+        <div class="menu-filters-grid">
+            <button class="filter-card active" data-filter="all">
+                <span class="material-icons">restaurant</span>
+                <span>All</span>
+            </button>
+            <button class="filter-card" data-filter="burger">
+                <span class="material-icons">lunch_dining</span>
+                <span>Burgers</span>
+            </button>
+            <button class="filter-card" data-filter="pizza">
+                <span class="material-icons">local_pizza</span>
+                <span>Pizzas</span>
+            </button>
+            <button class="filter-card" data-filter="chicken">
+                <span class="material-icons">fastfood</span>
+                <span>Chicken</span>
+            </button>
+            <button class="filter-card" data-filter="beef">
+                <span class="material-icons">set_meal</span>
+                <span>Beef</span>
+            </button>
+            <button class="filter-card" data-filter="subway">
+                <span class="material-icons">bakery_dining</span>
+                <span>Subway</span>
+            </button>
+            <button class="filter-card" data-filter="shawarma">
+                <span class="material-icons">kebab_dining</span>
+                <span>Shawarma</span>
+            </button>
+            <button class="filter-card" data-filter="drinks">
+                <span class="material-icons">local_cafe</span>
+                <span>Drinks</span>
+            </button>
+        </div>
+    </section>
+    <section class="menu-page-content">
+        <div class="full-menu-grid" id="menu-container">
+            <div class="menu-card menu-item" data-category="burger">
+                <img src="menu_images/double_beef_burger.png" alt="Double Beef Burger">
+                <h3>Double Beef Burger</h3>
+                <p class="price">Rs. 1000</p>
+                <button class="btn btn-primary btn-block add-to-cart-btn">Add to Cart</button>
+            </div>
+            <div class="menu-card menu-item" data-category="burger">
+                <img src="menu_images/cheese_burger.png" alt="Cheese Burger">
+                <h3>Cheese Burger</h3>
+                <p class="price">Rs. 800</p>
+                <button class="btn btn-primary btn-block add-to-cart-btn">Add to Cart</button>
+            </div>
+            <div class="menu-card menu-item" data-category="burger">
+                <img src="menu_images/spicy_chicken_burger.png" alt="Spicy Chicken Burger">
+                <h3>Spicy Chicken Burger</h3>
+                <p class="price">Rs. 850</p>
+                <button class="btn btn-primary btn-block add-to-cart-btn">Add to Cart</button>
+            </div>
+            <div class="menu-card menu-item" data-category="burger">
+                <img src="menu_images/veggie_burger.png" alt="Veggie Burger">
+                <h3>Veggie Burger</h3>
+                <p class="price">Rs. 880</p>
+                <button class="btn btn-primary btn-block add-to-cart-btn">Add to Cart</button>
+            </div>
+            <div class="menu-card menu-item" data-category="burger">
+                <img src="menu_images/bbq_bacon_burger.png" alt="BBQ Bacon Burger">
+                <h3>BBQ Bacon Burger</h3>
+                <p class="price">Rs. 1080</p>
+                <button class="btn btn-primary btn-block add-to-cart-btn">Add to Cart</button>
+            </div>
+            <div class="menu-card menu-item" data-category="pizza">
+                <img src="menu_images/margherita_pizza.png" alt="Margherita Pizza">
+                <h3>Margherita Pizza</h3>
+                <p class="price">Rs. 950</p>
+                <button class="btn btn-primary btn-block add-to-cart-btn">Add to Cart</button>
+            </div>
+            <div class="menu-card menu-item" data-category="pizza">
+                <img src="menu_images/pepperoni_pizza.png" alt="Pepperoni Pizza">
+                <h3>Pepperoni Pizza</h3>
+                <p class="price">Rs. 1120</p>
+                <button class="btn btn-primary btn-block add-to-cart-btn">Add to Cart</button>
+            </div>
+            <div class="menu-card menu-item" data-category="pizza">
+                <img src="menu_images/bbq_chicken_pizza.png" alt="BBQ Chicken Pizza">
+                <h3>BBQ Chicken Pizza</h3>
+                <p class="price">Rs. 1150</p>
+                <button class="btn btn-primary btn-block add-to-cart-btn">Add to Cart</button>
+            </div>
+            <div class="menu-card menu-item" data-category="pizza">
+                <img src="menu_images/four_cheese_pizza.png" alt="Four Cheese Pizza">
+                <h3>Four Cheese Pizza</h3>
+                <p class="price">Rs. 1000</p>
+                <button class="btn btn-primary btn-block add-to-cart-btn">Add to Cart</button>
+            </div>
+            <div class="menu-card menu-item" data-category="pizza">
+                <img src="menu_images/hawaiian_pizza.png" alt="Hawaiian Pizza">
+                <h3>Hawaiian Pizza</h3>
+                <p class="price">Rs. 1050</p>
+                <button class="btn btn-primary btn-block add-to-cart-btn">Add to Cart</button>
+            </div>
+            <div class="menu-card menu-item" data-category="chicken">
+                <img src="menu_images/fried_chicken.png" alt="Fried Chicken">
+                <h3>Fried Chicken</h3>
+                <p class="price">Rs. 1080</p>
+                <button class="btn btn-primary btn-block add-to-cart-btn">Add to Cart</button>
+            </div>
+            <div class="menu-card menu-item" data-category="chicken">
+                <img src="menu_images/chicken_wings.png" alt="BBQ Chicken Wings">
+                <h3>BBQ Chicken Wings</h3>
+                <p class="price">Rs. 920</p>
+                <button class="btn btn-primary btn-block add-to-cart-btn">Add to Cart</button>
+            </div>
+            <div class="menu-card menu-item" data-category="chicken">
+                <img src="menu_images/grilled_chicken.png" alt="Grilled Chicken Breast">
+                <h3>Grilled Chicken Breast</h3>
+                <p class="price">Rs. 1120</p>
+                <button class="btn btn-primary btn-block add-to-cart-btn">Add to Cart</button>
+            </div>
+            <div class="menu-card menu-item" data-category="chicken">
+                <img src="menu_images/chicken_strips.png" alt="Chicken Strips">
+                <h3>Chicken Strips</h3>
+                <p class="price">Rs. 800</p>
+                <button class="btn btn-primary btn-block add-to-cart-btn">Add to Cart</button>
+            </div>
+            <div class="menu-card menu-item" data-category="chicken">
+                <img src="menu_images/chicken_roll.png" alt="Chicken Roll">
+                <h3>Chicken Roll</h3>
+                <p class="price">Rs. 600</p>
+                <button class="btn btn-primary btn-block add-to-cart-btn">Add to Cart</button>
+            </div>
+            <div class="menu-card menu-item" data-category="beef">
+                <img src="menu_images/beef_steak.png" alt="Beef Steak">
+                <h3>Beef Steak</h3>
+                <p class="price">Rs. 1800</p>
+                <button class="btn btn-primary btn-block add-to-cart-btn">Add to Cart</button>
+            </div>
+            <div class="menu-card menu-item" data-category="beef">
+                <img src="menu_images/beef_ribs.png" alt="Beef Ribs">
+                <h3>Beef Ribs</h3>
+                <p class="price">Rs. 1520</p>
+                <button class="btn btn-primary btn-block add-to-cart-btn">Add to Cart</button>
+            </div>
+            <div class="menu-card menu-item" data-category="beef">
+                <img src="menu_images/beef_roast.png" alt="Beef Roast">
+                <h3>Beef Roast</h3>
+                <p class="price">Rs. 1320</p>
+                <button class="btn btn-primary btn-block add-to-cart-btn">Add to Cart</button>
+            </div>
+            <div class="menu-card menu-item" data-category="beef">
+                <img src="menu_images/beef_brisket.png" alt="Beef Brisket">
+                <h3>Beef Brisket</h3>
+                <p class="price">Rs. 1600</p>
+                <button class="btn btn-primary btn-block add-to-cart-btn">Add to Cart</button>
+            </div>
+            <div class="menu-card menu-item" data-category="beef">
+                <img src="menu_images/beef_meatballs.png" alt="Beef Meatballs">
+                <h3>Beef Meatballs</h3>
+                <p class="price">Rs. 1150</p>
+                <button class="btn btn-primary btn-block add-to-cart-btn">Add to Cart</button>
+            </div>
+            <div class="menu-card menu-item" data-category="subway">
+                <img src="menu_images/italian_sub.png" alt="Italian BMT Sub">
+                <h3>Italian BMT Sub</h3>
+                <p class="price">Rs. 720</p>
+                <button class="btn btn-primary btn-block add-to-cart-btn">Add to Cart</button>
+            </div>
+            <div class="menu-card menu-item" data-category="subway">
+                <img src="menu_images/meatball_sub.png" alt="Meatball Marinara Sub">
+                <h3>Meatball Marinara Sub</h3>
+                <p class="price">Rs. 750</p>
+                <button class="btn btn-primary btn-block add-to-cart-btn">Add to Cart</button>
+            </div>
+            <div class="menu-card menu-item" data-category="subway">
+                <img src="menu_images/tuna_sub.png" alt="Tuna Sub">
+                <h3>Tuna Sub</h3>
+                <p class="price">Rs. 680</p>
+                <button class="btn btn-primary btn-block add-to-cart-btn">Add to Cart</button>
+            </div>
+            <div class="menu-card menu-item" data-category="subway">
+                <img src="menu_images/turkey_sub.png" alt="Turkey Breast Sub">
+                <h3>Turkey Breast Sub</h3>
+                <p class="price">Rs. 720</p>
+                <button class="btn btn-primary btn-block add-to-cart-btn">Add to Cart</button>
+            </div>
+            <div class="menu-card menu-item" data-category="subway">
+                <img src="menu_images/veggie_sub.png" alt="Veggie Delite Sub">
+                <h3>Veggie Delite Sub</h3>
+                <p class="price">Rs. 650</p>
+                <button class="btn btn-primary btn-block add-to-cart-btn">Add to Cart</button>
+            </div>
+            <div class="menu-card menu-item" data-category="shawarma">
+                <img src="menu_images/chicken_shawarma.png" alt="Chicken Shawarma Wrap">
+                <h3>Chicken Shawarma Wrap</h3>
+                <p class="price">Rs. 600</p>
+                <button class="btn btn-primary btn-block add-to-cart-btn">Add to Cart</button>
+            </div>
+            <div class="menu-card menu-item" data-category="shawarma">
+                <img src="menu_images/beef_shawarma.png" alt="Beef Shawarma Wrap">
+                <h3>Beef Shawarma Wrap</h3>
+                <p class="price">Rs. 680</p>
+                <button class="btn btn-primary btn-block add-to-cart-btn">Add to Cart</button>
+            </div>
+            <div class="menu-card menu-item" data-category="shawarma">
+                <img src="menu_images/mixed_shawarma.png" alt="Mixed Shawarma Plate">
+                <h3>Mixed Shawarma Plate</h3>
+                <p class="price">Rs. 1050</p>
+                <button class="btn btn-primary btn-block add-to-cart-btn">Add to Cart</button>
+            </div>
+            <div class="menu-card menu-item" data-category="shawarma">
+                <img src="menu_images/falafel_shawarma.png" alt="Falafel Shawarma Wrap">
+                <h3>Falafel Shawarma Wrap</h3>
+                <p class="price">Rs. 550</p>
+                <button class="btn btn-primary btn-block add-to-cart-btn">Add to Cart</button>
+            </div>
+            <div class="menu-card menu-item" data-category="shawarma">
+                <img src="menu_images/spicy_shawarma.png" alt="Spicy Chicken Shawarma">
+                <h3>Spicy Chicken Shawarma</h3>
+                <p class="price">Rs. 650</p>
+                <button class="btn btn-primary btn-block add-to-cart-btn">Add to Cart</button>
+            </div>
+            <div class="menu-card menu-item" data-category="drinks">
+                <img src="menu_images/cola_drink.png" alt="Fresh Cola">
+                <h3>Fresh Cola</h3>
+                <p class="price">Rs. 250</p>
+                <button class="btn btn-primary btn-block add-to-cart-btn">Add to Cart</button>
+            </div>
+            <div class="menu-card menu-item" data-category="drinks">
+                <img src="menu_images/orange_juice.png" alt="Orange Juice">
+                <h3>Orange Juice</h3>
+                <p class="price">Rs. 280</p>
+                <button class="btn btn-primary btn-block add-to-cart-btn">Add to Cart</button>
+            </div>
+            <div class="menu-card menu-item" data-category="drinks">
+                <img src="menu_images/lemonade.png" alt="Lemonade">
+                <h3>Fresh Lemonade</h3>
+                <p class="price">Rs. 250</p>
+                <button class="btn btn-primary btn-block add-to-cart-btn">Add to Cart</button>
+            </div>
+            <div class="menu-card menu-item" data-category="drinks">
+                <img src="menu_images/iced_coffee.png" alt="Iced Coffee">
+                <h3>Iced Coffee</h3>
+                <p class="price">Rs. 350</p>
+                <button class="btn btn-primary btn-block add-to-cart-btn">Add to Cart</button>
+            </div>
+            <div class="menu-card menu-item" data-category="drinks">
+                <img src="menu_images/strawberry_milkshake.png" alt="Strawberry Milkshake">
+                <h3>Strawberry Milkshake</h3>
+                <p class="price">Rs. 450</p>
+                <button class="btn btn-primary btn-block add-to-cart-btn">Add to Cart</button>
+            </div>
+            <div class="menu-card menu-item" data-category="drinks">
+                <img src="menu_images/iced_tea.png" alt="Iced Tea">
+                <h3>Fresh Iced Tea</h3>
+                <p class="price">Rs. 280</p>
+                <button class="btn btn-primary btn-block add-to-cart-btn">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="index.html" class="logo" style="text-decoration:none;">TasteHub<span class="dot">.</span></a>
+                <p>We provide the best, most delicious food right to your doorstep with super fast delivery. Your satisfaction is our priority.</p>
+                <div class="footer-socials">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Our Menu</a></li>
+                    <li><a href="service.html">Services</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Info</h4>
+                <p><i class="fas fa-map-marker-alt"></i> No. 550, Siraj Nagar, Kanthale</p>
+                <p><i class="fas fa-phone-alt"></i> +94 75 729 8092</p>
+                <p><i class="fas fa-envelope"></i> tastehub@delivery.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 TasteHub. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/mobile.js"></script>
+</body>
+</html>
